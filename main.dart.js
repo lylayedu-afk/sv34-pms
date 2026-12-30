@@ -106358,7 +106358,7 @@ var $async$D6=A.S(function(b,c){if(b===1){o.push(c)
 s=p}for(;;)switch(s){case 0:p=4
 m=t.N
 s=7
-return A.N(A.aSV(A.f0("https://fakestoreapi.com/auth/login"),B.aY.l2(a.hV()),A.at(["Content-Type","Application/json"],m,m)),$async$D6)
+return A.N(A.aSV(A.f0("https://fakestoreapi.com/auth/login"),B.aY.l2(a.hV()),A.at(["Content-Type","Application/json","Access-Control-Allow-Origin","*"],m,m)),$async$D6)
 case 7:n=c
 A.z8(n)
 m=n
